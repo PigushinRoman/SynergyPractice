@@ -1,0 +1,59 @@
+.profile-content{
+    padding: 10px;
+    display: flex;
+    gap:50px;
+    margin-bottom: 50px;
+}
+
+.page-header{
+    margin-bottom: 25px;
+}
+
+.profile-content .image-show{
+    margin-bottom: 20px;
+}
+
+.profile-left{
+    width: 290px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+
+.profile-right{
+    flex-grow: 1;
+}
+
+.profile-right .profile-content,.post-list{
+    padding: 0px;
+}
+
+.profile-field{
+    font-size: 20px;
+    font-weight: 400;
+
+    &:not(:last-of-type)
+    {
+        margin-bottom: 5px;
+    }
+}
+
+.profile-field-text{
+    font-size: 18px;
+    font-weight: 300;
+}
+
+.profile-field button{
+    font-size: 1rem;
+    border: none;
+    outline: none;
+    background-color: #222222;
+    color:#F0F0F0;
+    padding: 5px;
+    border-radius: 5px;
+    margin-right: 10px;
+
+    &:hover{
+        cursor: pointer;
+    }
+}

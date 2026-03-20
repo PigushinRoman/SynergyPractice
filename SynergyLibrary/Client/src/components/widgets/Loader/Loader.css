@@ -1,0 +1,22 @@
+@keyframes loaderAnimation {
+  from {transform:rotate(0deg);}
+  to {transform:rotate(360deg);}
+}
+
+.loader-wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    background-color: white;
+}
+
+.loader{
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 10px dashed green;
+    animation: loaderAnimation 1s infinite;
+}

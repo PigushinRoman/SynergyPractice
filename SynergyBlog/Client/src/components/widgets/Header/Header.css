@@ -1,0 +1,124 @@
+.header{
+    position: sticky;
+    top: 0;
+    display: flex;
+    width: 1440px;
+    padding: var(--basic-padding);
+    align-items: center;
+    justify-content: space-between;
+    height: var(--header-height);
+    background-color: white;
+    margin-bottom: 48px;
+    z-index: 1;
+}
+
+.profile{
+    width: 100%;
+    height: var(--header-height);
+    display: flex;
+    padding: var(--basic-padding);
+    align-items: center;
+}
+
+.header-menu-link{
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    font-size: 1.1rem;
+    text-decoration: underline;
+    gap:20px;
+}
+
+.header-menu-link-item{
+    &:hover{
+        cursor: pointer;
+    }
+}
+
+.modal-link{
+    text-decoration: underline;
+    font-weight: 600;
+
+    &:hover{
+        opacity: 0.75;
+        cursor: pointer;
+    }
+}
+
+.profile-menu{
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+}
+
+.profile-menu select{
+    border: none;
+    outline: none;
+    font-size: 1.1rem;
+    &:hover{
+        cursor: pointer;
+    }
+}
+
+.profile-menu option{
+    border: none;
+    outline: none;
+}
+
+.avatar-container{
+    width: 64px;
+    height: 64px;
+}
+
+.avatar-container img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.drop-down-controll-container{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    &:hover{
+        cursor: pointer;
+    }
+}
+
+.drop-down{
+    background-color: #343434;
+    border-radius: 5px;
+    padding: 10px;
+    position: fixed;
+    top: 100px;
+}
+
+.drop-down ul{
+    color: #F0F0F0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-align: center;
+}
+
+.drop-down ul li{
+    list-style: none;
+}
+
+.drop-down ul li a{
+    color: #F0F0F0;
+}
+
+.header-menu-link-item.special{
+    background-color: #222222;
+    color:#F0F0F0;
+    padding: 5px;
+    border-radius: 5px;
+    margin-right: 10px;
+}

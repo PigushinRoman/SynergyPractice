@@ -1,0 +1,138 @@
+.post-show{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.post-show .post-image-wrapper{
+    width: 1440px;
+    height: 450px;
+    background-color: grey;
+    border-radius: 5px;
+    margin-bottom: 50px;
+}
+
+.post-show img{
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    margin-bottom: 32px;
+    border-radius: 5px;
+}
+
+.post-show .post-content{
+    text-align: justify;
+}
+
+.post-show .post-title{
+    margin-bottom: 12px;
+}
+
+.post-show .meta-data{
+    margin-top:0px;
+    margin-bottom: 32px;
+}
+
+.meta-data a{
+    text-decoration: underline;
+
+    &:hover{
+        text-decoration: none;
+    }
+}
+
+.comment-container{
+    width: 100%;
+    min-height: 200px;
+    margin-bottom: 50px;
+}
+
+.comment-container textarea{
+    width: 100%;
+    height: 200px;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    resize: none;
+}
+
+.comment-container button{
+    width: 180px;
+    height: 36px;
+    border: none;
+    background-color: #222222;
+    border-radius: 5px;
+    color: #F0F0F0;
+    font-size: 18px;
+
+    &:hover{
+        cursor: pointer;
+        opacity: 0.75;
+    }
+}
+
+.comments-container{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+h3.comments-header{
+    margin-bottom: 20px;
+}
+
+
+.comment{
+    width: 100%;
+    background-color: rgba(95, 95, 95, 0.089);
+    padding: 10px;
+    display: flex;
+    gap: 20px;
+    border-radius: 5px;
+
+    &:not(:last-of-type)
+    {
+        margin-bottom: 10px;
+    }
+}
+
+.left{
+    display: flex;
+    
+}
+
+.content{
+    flex-grow: 1;
+    padding: 10px;
+}
+
+.avatar-wrapper{
+
+    width: 75px;
+    height: 75px;
+    margin-bottom: 10px;
+}
+
+.avatar-wrapper img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.image-placeholder{
+    width: 100%;
+    height: 100%;
+    background-color: grey;
+    border-radius: 50%;
+}
+
+.credentials{
+    font-size: 0.9rem;
+}
+.comment-date{
+    font-size: 0.75rem;
+}
+
+
+

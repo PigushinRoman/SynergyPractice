@@ -1,0 +1,43 @@
+.list-container{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.post-list-filters{
+    height: 250px;
+    width: 360px;
+    background-color: rgba(129, 129, 129, 0.082);
+    border-radius: 10px;
+    padding: 10px;
+    position: sticky;
+    top:var(--header-height);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    z-index: 0;
+}
+
+div.reset{
+   text-decoration: underline;
+}
+
+.tags-list{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag-link{
+    height: 100%;
+}
+
+.post-list{
+    padding: 10px;
+}
+
+.post-container:not(:last-of-type){
+    margin-bottom: 32px;
+}

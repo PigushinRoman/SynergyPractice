@@ -1,0 +1,13 @@
+.logo-link{
+    text-decoration:none;
+    padding: 10px;
+    background-color: #343434;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-link h1{
+    color: #F0F0F0;
+}
