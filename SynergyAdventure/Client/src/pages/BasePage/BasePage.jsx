@@ -1,9 +1,9 @@
 import "./BasePage.css"
-import { Header } from "../../components/widgets/Header/Header.jsx"
+import { Header } from "../../components/Header/Header.jsx";
 import { useContext } from "react";
-import { AuthContext } from "../../context/AuthContext.jsx";
+import { AuthContext } from "../../context/authContext.jsx";
 
-export function BasePage({children,refetch})
+export function BasePage({children})
 {
     const {user, setUser, isLoading} = useContext(AuthContext);
     if(isLoading)
@@ -13,7 +13,7 @@ export function BasePage({children,refetch})
     else{
         return(
         <div className="main-wrapper">
-            <Header refetch={refetch} authProp={{user,setUser}}/>
+            <Header authProp={{user,setUser}}/>
             <div className="content-wrapper">{children}</div>
         </div>
     )

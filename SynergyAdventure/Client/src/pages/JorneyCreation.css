@@ -1,0 +1,132 @@
+.post-section{
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #dbdbdbc9;
+    margin-bottom: 10px;
+}
+
+.post-section h3{
+    margin-bottom: 25px;
+    margin-top: 25px;
+}
+
+.post-container h3{
+    margin-bottom: 10px;
+}
+
+.post-container .controll input{
+    width: 100%;
+    height: 36px;
+    padding: 5px;
+    font-size: 24px;
+    border: none;
+    border-radius: 5px;
+    background-color: #ffffffc9;
+
+    &:focus{
+        outline: none;
+    }
+}
+
+.post-section .image-placeholder{
+    width: 100%;
+    height: 600px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 64px;
+    background-color: #acacacc9;
+    color:rgb(43, 43, 43);
+    margin-bottom: 10px;
+}
+
+.post-section .controll{
+    width: 100%;
+    height: 36px;
+
+    &:not(:last-of-type)
+    {
+        margin-bottom: 10px;
+    }
+}
+
+.post-section .controll.description{
+    height: 190px;
+    margin-top: 25px;
+}
+
+textarea{
+        width: 100%;
+        height: 100%;
+        resize: none;
+        padding: 5px;
+        font-size: 24px;
+        border: none;
+        border-radius: 5px;
+
+        &:focus{
+            outline: none;
+        }
+    }
+
+.post-section img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+
+.add-section{
+    width: 100%;
+    height: 48px;
+    background-color: rgb(58, 58, 58);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    border-radius: 10px;
+    color:#fff;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.ratings{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+}
+
+.ratings .controll{
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1;
+}
+
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  border: 2px solid #ffffffc9;;
+  border-radius: 8px;
+    padding: 7px 14px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+select:focus {
+  outline: none;
+}
+
+.post-section input#file{
+    width: 255px;
+    font-size: 32px;
+    margin-bottom: 25px;
+}

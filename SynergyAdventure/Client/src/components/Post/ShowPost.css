@@ -1,0 +1,65 @@
+/* 
+<div className="place">
+    <h3>{name}</h3>
+    <div className="image-placeholder">{imageUrl && <img src={imageUrl}/>}</div>
+    <p>{description}</p>
+    <p><strong>Затраты:</strong> {cost} рублей.</p>
+    <ul>
+        <li><strong>Удобство передвижения</strong>: {grades.comfort} / 5</li>
+        <li><strong>Безопасность</strong>: {grades.safety}  / 5</li>
+        <li><strong>Населённость</strong>: {grades.population}  / 5</li>
+        <li><strong>Растительность</strong>: {grades.vegitation}  / 5</li>
+    </ul>
+</div> 
+*/
+
+.place{
+    background-color: #dbdbdbc9;
+    padding: 10px;
+    margin-bottom: 25px;
+}
+
+.place .image-placeholder{
+    width: 100%;
+    height: 600px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 64px;
+    background-color: #acacacc9;
+    color:rgb(43, 43, 43);
+    margin-bottom: 25px;
+}
+
+.place .image-placeholder img{
+
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.place h3{
+    font-size: 1.5rem;
+}
+
+.place p{
+    font-size: 1.25rem;
+}
+
+.place-body{
+    margin-bottom: 25px;
+}
+
+.place-info p{
+    margin-bottom: 25px;
+}
+
+.place-info ul li{
+    list-style-type: none;
+}
+
+.place-info li{
+    margin-bottom: 5px;
+}

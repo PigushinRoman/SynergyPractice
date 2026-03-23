@@ -1,19 +1,16 @@
-Клиент для блога (Практика Синергия, блог)
+# React + Vite
 
-TODO:
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-ПОСТ:
-1. Страница просмотра всех постов(все юзеры)
-2. Страница добавления определенного поста(открытого для всех юзеров, скрытого для заолгиненных)
-3. Страница редактирования поста(переиспользовать страницу добавления с автопроставлением значения)
-4. Страница просмотра своих постов
+Currently, two official plugins are available:
 
-ЮЗЕР:
-1. Страница логина
-2. Страница регистрации
-3. Страница с профилем
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
+## React Compiler
 
-ПЛАН РАБОТ:
-1. Продумать архитектуру клиента
-2. Реализовать клиент
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+
+## Expanding the ESLint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.

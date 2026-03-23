@@ -1,6 +1,9 @@
 import bcrypt from "bcrypt";
 
-const secretSalt = "synergy-library-secret";
+const secretSalt = "JourneyDiaryHashSecret";
+
+
+//Методы для хэширования/сравнения паролей
 
 export async function hashPassword(plainPassword) 
 {

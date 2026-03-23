@@ -1,6 +1,6 @@
 import jwt from "jsonwebtoken";
 
-const jwtAccessSecret = "synergy-library-jwt-secret";
+const jwtAccessSecret = "JourneyDiaryJWTSecret";
 
 export function generateToken(userId)
 {
@@ -21,15 +21,13 @@ export function decodeToken(token)
   }
 }
 
-export function verifyToken(token)
+export function setTokenToCookie(res,token)
 {
-  try {
-    const decoded = jwt.verify(token, jwtAccessSecret);
-    if(decoded)
-    {
-      return true;
-    }
-  } catch (error) {
-    return false;
-  }
+    res.cookie("token",token,{
+        sameSite:"Lax",
+        httpOnly: true,
+        secure: false,
+        maxAge: 60 * 60 * 1000
+    });
+    return;
 }

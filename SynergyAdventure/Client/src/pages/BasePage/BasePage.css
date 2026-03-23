@@ -24,3 +24,7 @@
     margin: auto;
     background-color: white;
 }
+
+.content-wrapper h1{
+  margin-bottom: 25px;
+}
